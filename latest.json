@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.17.3",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/Swing-2026.11.17.3.zip",
-  "sha256": "6b1956ab48a7a02dfc00a04d16cdf88d3614c807b971faf570860279dc7ecb7a",
-  "notes": "Combined lineup: overnight drift after a down day (S&P and Russell, 6 PM to 9 AM ET) plus the sweep model at the New York open only. London and the afternoon are off for the sweep model; it trades real money only after it passes its test."
+  "version": "2026.11.21.1",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/Swing-2026.11.21.1.zip",
+  "sha256": "880f50224122997773661234f3c5253fff0f71c0dcedf28c0d2744fdedf5d728",
+  "notes": "Fresh start: every model that failed a strict pre-registered test was deleted. Swing now trades only the overnight drift after a down day on S&P and Russell (6 PM to 9 AM ET, covering Asia and London). Full research report included."
 }
