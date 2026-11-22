@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.21.2",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/Swing-2026.11.21.2.zip",
-  "sha256": "0a0db1b9ae5e052a56980201cf7ec275002229711eea7f6e79f8dd0416cf06f4",
-  "notes": "Downloads research prices for 36 futures markets (5-minute and hourly) so models can be tested on markets Swing doesn't trade yet. No trading changes."
+  "version": "2026.11.21.3",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/Swing-2026.11.21.3.zip",
+  "sha256": "c12bf608873ba1ee829b14b07888546f9a828f77ef009d7b5d959ad12e18f6f8",
+  "notes": "New: Practice card on the Edge tab. The 10 AM silver bullet (Nasdaq and Russell) now paper-trades every weekday with no real orders. After 40 trades it stays only if it averages +0.3R or better. Also includes the 36-market research report."
 }
