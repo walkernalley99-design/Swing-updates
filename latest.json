@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.21.3",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/Swing-2026.11.21.3.zip",
-  "sha256": "c12bf608873ba1ee829b14b07888546f9a828f77ef009d7b5d959ad12e18f6f8",
-  "notes": "New: Practice card on the Edge tab. The 10 AM silver bullet (Nasdaq and Russell) now paper-trades every weekday with no real orders. After 40 trades it stays only if it averages +0.3R or better. Also includes the 36-market research report."
+  "version": "2026.11.21.4",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/Swing-2026.11.21.4.zip",
+  "sha256": "1ca45a35c5cdb40fcd72f20198cdf2d9defc22e048e8698180149ce09b0a437c",
+  "notes": "The backtest now shows every model Swing uses: the overnight drift (real money) and the 10 AM silver bullet (practice), with its results on the saved 5-minute prices. The Edge page lists both."
 }
