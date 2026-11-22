@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.21.4",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/Swing-2026.11.21.4.zip",
-  "sha256": "1ca45a35c5cdb40fcd72f20198cdf2d9defc22e048e8698180149ce09b0a437c",
-  "notes": "The backtest now shows every model Swing uses: the overnight drift (real money) and the 10 AM silver bullet (practice), with its results on the saved 5-minute prices. The Edge page lists both."
+  "version": "2026.11.22.1",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/Swing-2026.11.22.1.zip",
+  "sha256": "145f42c42b316315d016f4b9e2254845cd448634e0337ac47c4d0da1f9f70d89",
+  "notes": "Overnight drift: new selloff rule. It sits the night out when the market is down more than 5% in 5 sessions. On 2+ years it raised S&P profit factor from 1.56 to 1.83 and never skipped a winning stretch. It skips tonight (S&P down 9% this week)."
 }
