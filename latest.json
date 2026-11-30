@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.30.2",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/Swing-2026.11.30.2.zip",
-  "sha256": "ee33b940869ce2efef6b8f4d4f8a606a64fa844c459a975de858f5afcd5d072f",
-  "notes": "The 10 AM silver bullet and the put/call walls now place real orders on Topstep practice accounts (set an account's type to Practice in Settings), plus the paper record. When a model's paper record reaches 40 trades averaging +0.3R or better, Swing switches it to your real accounts automatically; if it fails, Swing stops trading it. The silver bullet uses a limit order at the gap's middle, cancelled at 11:00 ET."
+  "version": "2026.11.30.3",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/Swing-2026.11.30.3.zip",
+  "sha256": "471b57e973d569b92e6469af696c7b459fd848da0156c040462b5308968abe1b",
+  "notes": "New: Settings > Trade size (1x to 10x). Multiplies every model's contracts on every account. Practice and paper accounts trade the full size; real Combine and funded accounts still cut any trade that would risk over 60% of the room above the loss limit."
 }
