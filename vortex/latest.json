@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.30.7",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/vortex/Vortex-2026.11.30.7.zip",
-  "sha256": "0062d940ccd603e1c5182936a449ff759654bc39dc10357a2e528f4426b2690a",
-  "notes": "Profile shows your real rules (24/7 trading when quiet hours are off)."
+  "version": "2026.11.30.8",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/vortex/Vortex-2026.11.30.8.zip",
+  "sha256": "3254a0b633f32cdded83290f0be0bbf6cb8ac5e7cdcc42d0b79947e8be80fd11",
+  "notes": "Breakout takes more trades: coins near their high count, 1.3x volume is enough, chart data refreshes faster, and the live price is re-checked before buying. A one-tick price glitch can no longer trigger a sell."
 }
