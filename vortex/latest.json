@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.30.8",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/vortex/Vortex-2026.11.30.8.zip",
-  "sha256": "3254a0b633f32cdded83290f0be0bbf6cb8ac5e7cdcc42d0b79947e8be80fd11",
-  "notes": "Breakout takes more trades: coins near their high count, 1.3x volume is enough, chart data refreshes faster, and the live price is re-checked before buying. A one-tick price glitch can no longer trigger a sell."
+  "version": "2026.12.02.1",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/vortex/Vortex-2026.12.02.1.zip",
+  "sha256": "803fb325fcc7cd4292132706939a05e8f39771dedb1b37f2373831a487d384e4",
+  "notes": "Trading desk rules exactly (2% risk per trade, 5 coins max, holder/dev limits, new-high rule, half off at 2x, stop -35%), skips coins over $30M market cap, and DexScreener charts inside the app."
 }
