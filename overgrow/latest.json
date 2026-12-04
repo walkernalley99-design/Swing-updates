@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.04.1",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.04.1.zip",
-  "sha256": "dced3f4bae825f9e9a9065351577b799de8393ccd205d58a568f408700ec791c",
-  "notes": "OverGrow HQ: clients, to-dos, notes, Lead Machine built in, content ideas, Google Calendar, and the coach in one app."
+  "version": "2026.12.04.2",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.04.2.zip",
+  "sha256": "0aa8254f090b247669dd890bb1823be66c8d8b8c1bd2dc44aca4a1bd30dba56e",
+  "notes": "Coach checks every Meta ad against Andromeda rules."
 }
