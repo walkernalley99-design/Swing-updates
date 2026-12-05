@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.04.4",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.04.4.zip",
-  "sha256": "11e5e593cec008746be4bed49cfb3824989e28cc3be7efee0ae742d7d569223a",
-  "notes": "Apple-style redesign with the new OverGrow logo and line icons. Coach can run on your Claude plan."
+  "version": "2026.12.04.5",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.04.5.zip",
+  "sha256": "ad261be661429f057743e9c93ca6b6b4fe791b97e99812a240b15eec00af6dff",
+  "notes": "Connect Claude plan button in Settings (no terminal needed)."
 }
