@@ -38,6 +38,13 @@ for f in z.infolist():
 print("OverGrow HQ %s: %d files" % (info["version"], n))
 PY
 
+# Claude Code: lets the coach run on Walker's own Claude plan (no separate API bill)
+if ! command -v claude >/dev/null 2>&1; then
+  echo "Installing Claude Code for the coach (1-2 minutes)..."
+  sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq nodejs npm >/dev/null
+  sudo npm install -g --silent @anthropic-ai/claude-code >/dev/null 2>&1 || echo "Claude Code didn't install; the coach can still use an API key."
+fi
+
 echo "Installing Python packages..."
 [ -d .venv ] || python3 -m venv .venv
 .venv/bin/pip install -q --upgrade pip >/dev/null
