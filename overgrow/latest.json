@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.04.5",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.04.5.zip",
-  "sha256": "ad261be661429f057743e9c93ca6b6b4fe791b97e99812a240b15eec00af6dff",
-  "notes": "Connect Claude plan button in Settings (no terminal needed)."
+  "version": "2026.12.04.6",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.04.6.zip",
+  "sha256": "87662a298f5ac686ddf7c23d4b58557eb1f9c2dfa74b9b1ce13d8eb1b182d3a8",
+  "notes": "Previews get the company's Google photos and reviews. Build or rebuild a lead's free site from the app."
 }
