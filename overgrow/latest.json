@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.08.6",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.08.6.zip",
-  "sha256": "2937aba0c52fe0e6dddc690dc0ae3962c5ffe9a81b2b6108d434bb7f688be136",
-  "notes": "Coach is now Claude for marketing and OverGrow"
+  "version": "2026.12.08.7",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.08.7.zip",
+  "sha256": "3e199b2eed733d2c03ffa323e6049bee759f73e6289fecd53e2a0db3b159a395",
+  "notes": "Website quote requests in HQ with free preview and booking; Claude knows the new OverGrow offer; Lead Machine email fixes"
 }
