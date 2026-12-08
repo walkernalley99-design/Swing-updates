@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.08.5",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.08.5.zip",
-  "sha256": "dfe3e8793a72b69f398b92f5ade5bb16e75370046a4eca2a05a2fae3dde4e8b3",
-  "notes": "Coach replies survive dropped connections, notes on videos, coach can fix lessons"
+  "version": "2026.12.08.6",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.08.6.zip",
+  "sha256": "2937aba0c52fe0e6dddc690dc0ae3962c5ffe9a81b2b6108d434bb7f688be136",
+  "notes": "Coach is now Claude for marketing and OverGrow"
 }
