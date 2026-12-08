@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.08.1",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.08.1.zip",
-  "sha256": "3ad754cd7381b4bc3c2698b98069101da31021c7a4119651b9fc4513dc9f7e7c",
-  "notes": "Teach the coach with videos"
+  "version": "2026.12.08.2",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.08.2.zip",
+  "sha256": "f15887e677624cd8f3cff49d677e33d4c3a93f8d73a41e0c16e80b05fe3c551f",
+  "notes": "Video messages stay in chat, upload progress, YouTube links"
 }
