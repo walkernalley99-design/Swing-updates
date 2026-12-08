@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.08.4",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.08.4.zip",
-  "sha256": "b3f5e5aeb5e73cc4307ec8d4d720892210e53186882b4f43cb848dfdaaef8afc",
-  "notes": "Check for updates button, updates on open"
+  "version": "2026.12.08.5",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.08.5.zip",
+  "sha256": "dfe3e8793a72b69f398b92f5ade5bb16e75370046a4eca2a05a2fae3dde4e8b3",
+  "notes": "Coach replies survive dropped connections, notes on videos, coach can fix lessons"
 }
