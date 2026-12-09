@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.08.7",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.08.7.zip",
-  "sha256": "3e199b2eed733d2c03ffa323e6049bee759f73e6289fecd53e2a0db3b159a395",
-  "notes": "Website quote requests in HQ with free preview and booking; Claude knows the new OverGrow offer; Lead Machine email fixes"
+  "version": "2026.12.08.8",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.08.8.zip",
+  "sha256": "b9a10d2b1d16f508a92e16f1e87ba2659f80c14b7e59d22d954b928b331d6e3a",
+  "notes": "Phone notifications through the free ntfy app: new quote requests, lead replies, morning rundown"
 }
