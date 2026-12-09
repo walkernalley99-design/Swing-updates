@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.08.9",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.08.9.zip",
-  "sha256": "758d0b5935d3ac665e4b6b4c9c285b33c9c575746c9ea1c1c389a5462c9bbbff",
-  "notes": "The AI is now OG.ai (keeps phone notifications)"
+  "version": "2026.12.08.10",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.08.10.zip",
+  "sha256": "94e0741c630bc003827ee69637230be66840601916bd38f1e04b8bb1827e8d77",
+  "notes": "OverGrow website in Sites: see it, change it with OG, undo, visits and quotes"
 }
