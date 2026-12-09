@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.08.8",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.08.8.zip",
-  "sha256": "b9a10d2b1d16f508a92e16f1e87ba2659f80c14b7e59d22d954b928b331d6e3a",
-  "notes": "Phone notifications through the free ntfy app: new quote requests, lead replies, morning rundown"
+  "version": "2026.12.08.9",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.08.9.zip",
+  "sha256": "758d0b5935d3ac665e4b6b4c9c285b33c9c575746c9ea1c1c389a5462c9bbbff",
+  "notes": "The AI is now OG.ai (keeps phone notifications)"
 }
