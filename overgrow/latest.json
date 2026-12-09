@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.08.10",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.08.10.zip",
-  "sha256": "94e0741c630bc003827ee69637230be66840601916bd38f1e04b8bb1827e8d77",
-  "notes": "OverGrow website in Sites: see it, change it with OG, undo, visits and quotes"
+  "version": "2026.12.09.1",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.09.1.zip",
+  "sha256": "3fb87dd37315c51b9003f8cfb6fa0ecf3fcc4c854467535337b540d0d196d142",
+  "notes": "Text queue on Leads: OG writes a custom text per lead, you tap Send from your own phone"
 }
