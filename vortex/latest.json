@@ -1,6 +1,6 @@
 {
   "version": "2026.12.08.1",
   "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/vortex/Vortex-2026.12.08.1.zip",
-  "sha256": "6dedd1480a494aa51a74c6270f1a0c4f3276c1e9a3157226108810984c31ac45",
-  "notes": "Safety layer: every order is saved before it's sent and sent only once; timed-out swaps get checked against the wallet instead of lost; wallet check after restarts; Ask me first mode (approve each buy); 15% kill switch; no buys on stale prices; live test before real money."
+  "sha256": "65911b2fe956b7fcd5dba149823d6c4408963bf044ce223b3c84bde228aaae3c",
+  "notes": "Safety layer: orders saved before sending and sent once; timed-out swaps checked against the wallet; Ask me first; 15% kill switch; live test before real money. Plus: pass card on backtests, lucky-fluke check in Optimize, AI judge, strategy versions with undo, and a money ladder for real trades."
 }
