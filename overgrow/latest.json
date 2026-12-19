@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.19.1",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.19.1.zip",
-  "sha256": "fb519361a9900d24f069e3ef9a1155588072ea46635f2a3f82310540239ad0ac",
-  "notes": "Hiring leads built in: Find leads and Send all, Autopilot every Monday, only landscapers hiring for marketing/social/video, best-paying first. Lead Machine ignores auto-replies."
+  "version": "2026.12.19.2",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.19.2.zip",
+  "sha256": "00ee006350eba4ecb7124952149ba50e8ea5272a5fd3801c6a1bbbc747e0ee9a",
+  "notes": "Revenue tracker: log one-time fees and monthly payments, see collected vs the $10k/month goal. Plus Hiring leads built in (Find leads, Send all, Monday autopilot)."
 }
