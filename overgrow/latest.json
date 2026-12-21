@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.21.2",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.21.2.zip",
-  "sha256": "9d1a106a3fc2283ac810161542bebf13c3e24515cfa97ec831b80851032c487f",
-  "notes": "Lead Machine: a stuck job can no longer freeze Autopilot (cleared after 45 min), mailbox checks time out instead of hanging, and the Autopilot card shows why it is or isn't sending (today's sends, limit, ready, last send, any error)."
+  "version": "2026.12.21.3",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.21.3.zip",
+  "sha256": "14ef7109750bbdceeb176e87e2ab910678fcf30a7602b9e1438490403e3c7e70",
+  "notes": "Lead Machine sends 2 new emails for every follow-up, so a follow-up backlog no longer blocks new leads and hiring emails."
 }
