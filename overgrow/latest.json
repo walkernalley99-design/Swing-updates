@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.21.5",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.21.5.zip",
-  "sha256": "9c23441255f2d74a02214d358095101ec17fa8e0a2c0be166e4a971547526d1c",
-  "notes": "No more free sites: previews are off, follow-ups and texts never send preview links, the email signature no longer links the old Vercel site, and non-Alabama website leads are held until the new Facebook/Instagram ads email is approved."
+  "version": "2026.12.21.6",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.21.6.zip",
+  "sha256": "2bf1daa8a5f41c424d74067321f3a593df0f568ac710bb008fb41575a7db0c73",
+  "notes": "Ads email for leads outside Alabama approved and sending. Hiring emails outside Alabama never mention video or photos (filming is Alabama only)."
 }
