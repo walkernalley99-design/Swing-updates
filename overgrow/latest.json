@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.21.3",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.21.3.zip",
-  "sha256": "14ef7109750bbdceeb176e87e2ab910678fcf30a7602b9e1438490403e3c7e70",
-  "notes": "Lead Machine sends 2 new emails for every follow-up, so a follow-up backlog no longer blocks new leads and hiring emails."
+  "version": "2026.12.21.4",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.21.4.zip",
+  "sha256": "2d4926bb056ac148e38620ce6c2980c4e89cbce51b2d0bc2dafdebc7c830a328",
+  "notes": "New pages: Win back (people who went quiet), Agreements, Profit and Contacts. Plus search (Ctrl K), a grouped menu, new number cards, and what just happened on Today."
 }
