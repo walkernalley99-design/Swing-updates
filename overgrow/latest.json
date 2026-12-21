@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.21.4",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.21.4.zip",
-  "sha256": "2d4926bb056ac148e38620ce6c2980c4e89cbce51b2d0bc2dafdebc7c830a328",
-  "notes": "New pages: Win back (people who went quiet), Agreements, Profit and Contacts. Plus search (Ctrl K), a grouped menu, new number cards, and what just happened on Today."
+  "version": "2026.12.21.5",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.21.5.zip",
+  "sha256": "9c23441255f2d74a02214d358095101ec17fa8e0a2c0be166e4a971547526d1c",
+  "notes": "No more free sites: previews are off, follow-ups and texts never send preview links, the email signature no longer links the old Vercel site, and non-Alabama website leads are held until the new Facebook/Instagram ads email is approved."
 }
