@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.21.6",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.21.6.zip",
-  "sha256": "2bf1daa8a5f41c424d74067321f3a593df0f568ac710bb008fb41575a7db0c73",
-  "notes": "Ads email for leads outside Alabama approved and sending. Hiring emails outside Alabama never mention video or photos (filming is Alabama only)."
+  "version": "2026.12.21.7",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.21.7.zip",
+  "sha256": "d14853d5a822c91efd559d8f5ae31b32058d550582ee4da1eb8ffc6b8d2ea62f",
+  "notes": "The server log no longer prints the full HQ access key."
 }
