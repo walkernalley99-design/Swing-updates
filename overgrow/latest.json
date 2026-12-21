@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.21.7",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.21.7.zip",
-  "sha256": "d14853d5a822c91efd559d8f5ae31b32058d550582ee4da1eb8ffc6b8d2ea62f",
-  "notes": "The server log no longer prints the full HQ access key."
+  "version": "2026.12.21.8",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.21.8.zip",
+  "sha256": "1bb4e0c2e2538d4fd604a8cde7653b750395a46cb22fc98f29f4398c82432565",
+  "notes": "Walker is a high school junior. No one-company-per-town promise (removed from agreements and OG notes). OG offer notes drop the free month and free website preview."
 }
