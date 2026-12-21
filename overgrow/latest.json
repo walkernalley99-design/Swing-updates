@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.19.4",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.19.4.zip",
-  "sha256": "1e4a07cf9abec89c6c79fe0627f9adbdf558289bf94d13a97b1ee16a8982b237",
-  "notes": "Pipeline (drag deals from New reply to Won, won deals become clients), one Inbox for every email reply and quote request with Draft with OG, and a booking link that moves deals to Call booked on its own."
+  "version": "2026.12.21.1",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.21.1.zip",
+  "sha256": "756dfec1aa3e003f5fdf1221643368c4b051dee2ca51c52a5f6a64880ae763a4",
+  "notes": "Hiring leads now shows Last run (when, Autopilot or you, what it found and sent) and where the emails are: sent, waiting, and when the next ones go out, plus a red warning if anything would stop them sending."
 }
