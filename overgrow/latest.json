@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.27.3",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.27.3.zip",
-  "sha256": "c771f31c2936bfae2f149bdc0e9ca6172ad333143bfa9e2c93f541cd82e25722",
-  "notes": "Skips addresses likely to bounce: scraping glitches (like %20 or long junk) and business emails that are not on the company website domain. Plus the self-healing bounce brake from 2026.12.27.2."
+  "version": "2026.12.27.4",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.27.4.zip",
+  "sha256": "244a1a2b34ff29d2e224e7f2e21ef2940ce9231e32b0a75820e1d218f7c367b8",
+  "notes": "Keeps the full 30 emails a day when bounces are a little high (it only warns). It still pauses for a day if bounces go over twice the limit."
 }
