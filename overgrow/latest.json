@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.27.1",
-  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.27.1.zip",
-  "sha256": "18dc958037c96ad6b925dfa862ad95f284f3099e8f761400d219efa2a8b524f9",
-  "notes": "Hiring leads search now also covers fencing, pool, pressure washing, tree and outdoor lighting companies hiring for marketing on Indeed and LinkedIn."
+  "version": "2026.12.27.2",
+  "zip": "https://raw.githubusercontent.com/walkernalley99-design/swing-updates/main/overgrow/OverGrow-2026.12.27.2.zip",
+  "sha256": "73293a1020a0d3d0652acd26fc01036047e2f492f845be94409148a3d7e23021",
+  "notes": "Bounce brake no longer stops sending for good: over the limit it slows to 10 a day, far over it pauses for the day, and it recovers on its own. Walker gets a phone alert, and the Autopilot card shows the bounce rate."
 }
